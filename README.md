@@ -162,14 +162,14 @@ Keywords: `PHP`, `Laravel`, `Postgres`, `MongoDB`, `Redis`, `Documentation`, `Su
 Keywords: `Customer Support`, `HTML` \
 <br/>
 
-[<img align="left" height="94px" width="94px" alt="NED College" src="https://media.licdn.com/dms/image/C4D0BAQFj67aQoFBzvA/company-logo_200_200/0/1638194919924?e=1681344000&v=beta&t=tqZfX2DnHv2z1FVsP74-L48QMA34BX0qvxMYJ1g-iMo"/>](https://ned.ie/)
+[<img align="left" height="94px" width="94px" alt="NED College" src="assets/logos/ned-college.jpg"/>](https://ned.ie/)
 
 **Software Developer** \
 [**NED College**](https://ned.ie/) • Dublin, Ireland \
 Keywords: `PHP`, `Laravel`, `MySQL`, `HTML`, `CSS`, `jQuery` \
 <br/>
 
-[<img align="left" height="94px" width="94px" alt="Metro Jornal" src="https://media.licdn.com/dms/image/C4D0BAQEFuwWr-1P6Uw/company-logo_200_200/0/1593456632619?e=1681344000&v=beta&t=YrwfMDTwGKeAr34_UOtsx3z8IM0OFlbm8Wj-Lrs-MNg"/>](https://metrojornal.com.br/)
+[<img align="left" height="94px" width="94px" alt="Metro Jornal" src="assets/logos/metro-jornal.jpg"/>](https://metrojornal.com.br/)
 
 **Software Developer** \
 [**Metro Jornal**](https://metrojornal.com.br/) • Sao Paulo, Brazil \
