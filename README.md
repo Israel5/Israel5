@@ -103,11 +103,11 @@ I speak <abbr title="English">🇬🇧</abbr> <abbr title="Portuguese">🇧🇷<
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     55 mins               █████████▒░░░░░░░░░░░░░░░   36.73 %
-Rust         27 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.05 %
-Go           25 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.21 %
-TypeScript   22 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.99 %
-Bash         10 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.29 %
+Markdown     54 mins               ███████████▓░░░░░░░░░░░░░   47.19 %
+Rust         21 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.95 %
+TypeScript   21 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.37 %
+Bash         9 mins                ██░░░░░░░░░░░░░░░░░░░░░░░   08.04 %
+Other        7 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.27 %
 ```
 
 <!--END_SECTION:waka-->
