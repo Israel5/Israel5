@@ -148,14 +148,14 @@ Keywords: `Software architecture`, `Laravel`, `C++`, `Python`, `Database`, `CI/C
 Keywords: `GPS integration`, `Documentation`, `Support`, `EDI` \
 <br/>
 
-[<img align="left" height="94px" width="94px" alt="FourKites" src="https://avatars.githubusercontent.com/u/58238020?s=200&v=44"/>](https://fourkites.com/)
+[<img align="left" height="94px" width="94px" alt="FourKites" src="https://avatars.githubusercontent.com/u/58238020?s=200&v=4"/>](https://fourkites.com/)
 
 **International Operations, Product Support & Integrations Specialist** \
 [**FourKites**](https://fourkites.com/) • Online \
 Keywords: `PHP`, `Laravel`, `Postgres`, `MongoDB`, `Redis`, `Documentation`, `Support` \
 <br/>
 
-[<img align="left" height="94px" width="94px" alt="FourKites" src="https://avatars.githubusercontent.com/u/15923860?s=200&v=4"/>](https://iqoption.com/)
+[<img align="left" height="94px" width="94px" alt="IQ Option" src="https://avatars.githubusercontent.com/u/15923860?s=200&v=4"/>](https://iqoption.com/)
 
 **Customer Support** \
 [**IQ Option**](https://iqoption.com/) • Saint Petersburg, Russia \
