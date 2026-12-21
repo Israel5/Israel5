@@ -2,9 +2,9 @@ name: Generate WakaTime Text Stats
 
 on:
   workflow_dispatch:
-  # run automatically every 30 minutes
+  # run automatically once a day
   schedule:
-    - cron: "*/30 * * * *" 
+    - cron: "0 6 * * *"
 
 permissions:
   contents: write

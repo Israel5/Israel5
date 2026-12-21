@@ -16,9 +16,11 @@
 
 More than writing codes, I love creating, automating and integrating things. My passion for solving problems motivates me to dig into customer problems and solve them using innovative technology.
 
-I'm currently working for the super-ultra-mega-amazing [@signifly](https://github.com/signifly) and I couldn't be happier!
+These days I'm building my own projects full-time. Here's what I'm working on:
 
-In my spare time I also work as an Integration Engineer at [@GPSIntegrations](https://github.com/GPSIntegrations).
+- 🧬 **[BinX](https://github.com/binx-lang/binx)**: my own programming language, designed to be simple, safe and fast, with Erlang-style concurrency. Compiler, editor support and a growing set of [packages](https://github.com/binx-packages).
+- 📦 **[Shipment Insight](https://shipmentinsight.com)**: AI freight intelligence that tracks every shipment in one live timeline, predicts arrivals and explains delays.
+- ✈️ **V1 Rotate**: an airline management game with a real-time flight simulator.
 
 I speak <abbr title="English">🇬🇧</abbr> <abbr title="Portuguese">🇧🇷</abbr> <abbr title="Spanish">🇪🇸</abbr> and am trying my best to learn <abbr title="French">🇫🇷</abbr>!
 
@@ -30,10 +32,10 @@ I speak <abbr title="English">🇬🇧</abbr> <abbr title="Portuguese">🇧🇷<
 
 <p align="center">
     <a href="https://github.com/Israel5" target="_blank">
-        <img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white&styleflat" />
+        <img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" />
     </a>
-    <a href="https://twitter.com/je_suis_israel" target="_blank">
-        <img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />
+    <a href="https://x.com/je_suis_israel" target="_blank">
+        <img alt="X" src="https://img.shields.io/badge/X-%23000000.svg?&style=for-the-badge&logo=x&logoColor=white" />
     </a>
     <a href="https://www.linkedin.com/in/israel5" target="_blank">
         <img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -87,6 +89,13 @@ I speak <abbr title="English">🇬🇧</abbr> <abbr title="Portuguese">🇧🇷<
             <img height="180em" alt="Profile Trophy." src="https://github-trophy-jagratadeb.vercel.app/?username=Israel5&column=6&theme=flat&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C">
         </picture>
     </p>
+    <p align="center">
+        <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg">
+            <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg">
+            <img alt="3D contribution calendar." src="profile-3d-contrib/profile-green-animate.svg">
+        </picture>
+    </p>
 </p>
 
 <p>&nbsp;</p>
@@ -94,9 +103,6 @@ I speak <abbr title="English">🇬🇧</abbr> <abbr title="Portuguese">🇧🇷<
 <details>
 <summary><b>:zap:&nbsp;&nbsp;Recent Activity</b></summary>
 <br/>
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
 
 📊 **I have recently worked with:**
 
@@ -208,7 +214,7 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDHWSEUvuRl76QZJs2IdMPu8mPjAsCIHar6IatacSHb
 }
 ```
 
-<p/>
+</p>
 
 <p align="center">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
