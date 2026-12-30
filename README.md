@@ -109,7 +109,11 @@ I speak <abbr title="English">🇬🇧</abbr> <abbr title="Portuguese">🇧🇷<
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+Markdown         19 hrs 22 mins        ██████████▓░░░░░░░░░░░░░░   42.01 %
+Other            9 hrs 26 mins         █████░░░░░░░░░░░░░░░░░░░░   20.47 %
+TypeScript       3 hrs 57 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 %
+C                3 hrs 51 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 %
+JSON             3 hrs 49 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.29 %
 ```
 
 <!--END_SECTION:waka-->
